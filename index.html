@@ -92,6 +92,22 @@
             color: #a0a4ab;
         }
 
+        /* 本次更新说明块 */
+        .update-block {
+            margin-top: 16px;
+            padding: 12px 14px;
+            background: #f6f9ff;
+            border-radius: 10px;
+            text-align: left;
+        }
+
+        .update-title {
+            margin-bottom: 10px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #303133;
+        }
+
         /* 说明区 */
         .notes {
             margin-top: 20px;
@@ -153,7 +169,19 @@
         <div class="app-icon">请假</div>
 
         <a class="download-btn" href="./qingjia.apk" download>下载安装包</a>
-        <div class="version-line">版本 v3.1.0 ｜ 约 57 KB</div>
+        <div class="version-line">版本 v<span class="js-ver">3.1.1</span> ｜ 约 57 KB</div>
+
+        <div class="update-block">
+            <div class="update-title">本次更新（v<span class="js-ver">3.1.1</span>）</div>
+            <div class="note">
+                <span class="note-index">1</span>
+                <span class="note-text">返回时不再返回历史页面，直接回到上级页面直到退出</span>
+            </div>
+            <div class="note">
+                <span class="note-index">2</span>
+                <span class="note-text">请及时更新，旧版本即将停止支持</span>
+            </div>
+        </div>
 
         <div class="notes">
             <div class="note">
@@ -174,6 +202,12 @@
     <div class="foot">如遇问题请联系管理员</div>
 
 </div>
+
+<script>
+    /* 版本号单一来源：只改这一处，“版本 v…”与“本次更新（v…）”会一起变 */
+    var PAGE_VERSION = '3.1.1';
+    [].forEach.call(document.querySelectorAll('.js-ver'), function (el) { el.textContent = PAGE_VERSION; });
+</script>
 
 </body>
 </html>
