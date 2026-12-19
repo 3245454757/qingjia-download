@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>请假系统 · 历史更新</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+            background: #f5f7fa;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 28px 20px calc(28px + env(safe-area-inset-bottom));
+            padding-top: calc(28px + env(safe-area-inset-top));
+            -webkit-font-smoothing: antialiased;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        .container { width: 100%; max-width: 414px; }
+
+        /* 顶部标题 */
+        .head { text-align: center; margin-bottom: 20px; }
+
+        .head-title {
+            font-size: 22px;
+            font-weight: 600;
+            color: #2c3138;
+            letter-spacing: .5px;
+        }
+
+        .head-sub {
+            margin-top: 6px;
+            font-size: 13px;
+            color: #909399;
+            letter-spacing: .2px;
+        }
+
+        /* 白卡 */
+        .card {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, .06);
+            padding: 20px 20px 22px;
+        }
+
+        /* 单个版本块 */
+        .release {
+            padding: 14px 0;
+            border-bottom: 1px solid #eef0f3;
+            text-align: left;
+        }
+
+        .release:first-child { padding-top: 4px; }
+
+        .release:last-of-type { border-bottom: none; padding-bottom: 6px; }
+
+        .release-head {
+            display: flex;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+
+        .release-ver {
+            font-size: 15px;
+            font-weight: 600;
+            color: #303133;
+        }
+
+        .release-tag {
+            padding: 1px 7px;
+            border-radius: 999px;
+            background: #eaf2fe;
+            color: #5a9cf5;
+            font-size: 11px;
+            font-weight: 600;
+            line-height: 1.6;
+        }
+
+        .release-date {
+            margin-left: auto;
+            font-size: 12px;
+            color: #a0a4ab;
+        }
+
+        .note {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+
+        .note:last-child { margin-bottom: 0; }
+
+        .note-index {
+            flex: none;
+            width: 18px;
+            height: 18px;
+            margin-top: 1px;
+            border-radius: 50%;
+            background: #eaf2fe;
+            color: #5a9cf5;
+            font-size: 11px;
+            font-weight: 600;
+            line-height: 18px;
+            text-align: center;
+        }
+
+        .note-text {
+            font-size: 12.5px;
+            color: #606266;
+            line-height: 1.7;
+            word-break: break-word;
+        }
+
+        /* 返回下载页按钮 */
+        .back-btn {
+            display: block;
+            width: 100%;
+            margin-top: 16px;
+            padding: 13px;
+            border-radius: 12px;
+            background: #5a9cf5;
+            color: #fff;
+            font-size: 15px;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+            box-shadow: 0 4px 14px rgba(90, 156, 245, .3);
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .back-btn:active { background: #4a8ae0; }
+
+        /* 底部极小灰字 */
+        .foot {
+            margin-top: 18px;
+            font-size: 10px;
+            color: #c0c4cc;
+            text-align: center;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="head">
+        <div class="head-title">历史更新</div>
+        <div class="head-sub">请假系统 · 安卓版 App</div>
+    </div>
+
+    <div class="card">
+
+        <div class="release">
+            <div class="release-head">
+                <span class="release-ver">v3.1.2</span>
+                <span class="release-tag">当前版本</span>
+                <span class="release-date">2026-12-19</span>
+            </div>
+            <div class="note">
+                <span class="note-index">1</span>
+                <span class="note-text">适配鸿蒙系统保持后台，不重新冷启动</span>
+            </div>
+        </div>
+
+        <div class="release">
+            <div class="release-head">
+                <span class="release-ver">v3.1.1</span>
+                <span class="release-date">2026-12-01</span>
+            </div>
+            <div class="note">
+                <span class="note-index">1</span>
+                <span class="note-text">返回时不再返回历史页面，直接回到上级页面直到退出</span>
+            </div>
+            <div class="note">
+                <span class="note-index">2</span>
+                <span class="note-text">请及时更新，旧版本即将停止支持</span>
+            </div>
+        </div>
+
+        <div class="release">
+            <div class="release-head">
+                <span class="release-ver">v3.1.0</span>
+                <span class="release-date">2026-11-25</span>
+            </div>
+            <div class="note">
+                <span class="note-index">1</span>
+                <span class="note-text">更新安装包并统一版本号为 3.1.0（锁竖屏、设备号补丁）</span>
+            </div>
+        </div>
+
+        <a class="back-btn" href="index.html">返回下载页</a>
+    </div>
+
+    <div class="foot">如遇问题请联系管理员</div>
+
+</div>
+
+</body>
+</html>

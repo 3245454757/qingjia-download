@@ -108,6 +108,17 @@
             color: #303133;
         }
 
+        .changelog-link {
+            display: inline-block;
+            margin-top: 10px;
+            font-size: 12px;
+            color: #5a9cf5;
+            text-decoration: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .changelog-link:active { color: #4a8ae0; }
+
         /* 说明区 */
         .notes {
             margin-top: 20px;
@@ -169,19 +180,16 @@
         <div class="app-icon">请假</div>
 
         <a class="download-btn" href="./qingjia.apk" download>下载安装包</a>
-        <div class="version-line">版本 v<span class="js-ver">3.1.1</span> ｜ 约 57 KB</div>
+        <div class="version-line">版本 v<span class="js-ver">3.1.2</span> ｜ 约 57 KB</div>
 
         <div class="update-block">
-            <div class="update-title">本次更新（v<span class="js-ver">3.1.1</span>）</div>
+            <div class="update-title">本次更新（v<span class="js-ver">3.1.2</span>）</div>
             <div class="note">
                 <span class="note-index">1</span>
-                <span class="note-text">返回时不再返回历史页面，直接回到上级页面直到退出</span>
-            </div>
-            <div class="note">
-                <span class="note-index">2</span>
-                <span class="note-text">请及时更新，旧版本即将停止支持</span>
+                <span class="note-text">适配鸿蒙系统保持后台，不重新冷启动</span>
             </div>
         </div>
+        <a class="changelog-link" href="changelog.html">查看历史更新 ›</a>
 
         <div class="notes">
             <div class="note">
@@ -205,7 +213,7 @@
 
 <script>
     /* 版本号单一来源：只改这一处，“版本 v…”与“本次更新（v…）”会一起变 */
-    var PAGE_VERSION = '3.1.1';
+    var PAGE_VERSION = '3.1.2';
     [].forEach.call(document.querySelectorAll('.js-ver'), function (el) { el.textContent = PAGE_VERSION; });
 </script>
 
